@@ -1,0 +1,22 @@
+[project]
+name = "moviepilot-plugin-p115strmhelper"
+dynamic = ["version"]
+requires-python = ">=3.12"
+dependencies = [
+    "aligo~=6.2.8",
+    "diskcache~=5.6.3",
+    "full_strm_sync==0.1.6",
+    "httpx[http2]",
+    "mfusepy~=3.1.0",
+    "numpy",
+    "orjson",
+    "p115center-sdk==0.0.17",
+    "p115client==0.0.9.6.5.1",
+    "pyahocorasick~=2.3.0",
+    "qrcode_terminal~=0.8",
+    "sentry-sdk~=2.68.0",
+    "share_strm_scan==0.2.2",
+    "slippers-proxy~=0.3.0",
+    "txt_tree_storage==0.2.1",
+    "zstandard~=0.25.0",
+]

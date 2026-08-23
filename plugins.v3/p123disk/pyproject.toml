@@ -1,0 +1,8 @@
+[project]
+name = "moviepilot-plugin-p123disk"
+dynamic = ["version"]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx[http2]",
+    "p123client @ https://github.com/jdzjy/p123client/archive/refs/heads/main.zip",
+]
